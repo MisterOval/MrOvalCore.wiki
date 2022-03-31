@@ -1,2 +1,2 @@
 Welcome to the MrOvalCore documentation! Feel free to use MOC in any of your projects, but please credit "Zack Reavis" or "MrOvalCore"!
-If something is confusing or I don't explain it good enough, submit an error, also do that if something is broken.## 
+If something is confusing or I don't explain it good enough, submit an error, also do that if something is broken.
