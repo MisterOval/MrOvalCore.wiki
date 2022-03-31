@@ -3,7 +3,7 @@
 ###  https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js
 ###  https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/addons/p5.sound.min.js
 
-## To use MOC you can either put the "Core.js" file into your folder with your sketch file, or make a file in p5.js and copy the code in there. Or put this cdn into your html file, if it doesn't work submit an issue report.
+## To use MOC you can either put the "Core.js" file into your folder with your sketch file, or make a file in p5.js and copy the code in there. Or put this cdn into your html file, if it doesn't work check "Adding MrOvalCore To Your Projects".
 ### https://cdn.jsdelivr.net/gh/MisterOval/MrOvalCore@master/Core.js
 
 ## In your setup function put `mOCSetup();`
