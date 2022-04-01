@@ -17,4 +17,4 @@
 
 ### Way #3 (easiest):
 
-#### Simply add `<script src="https://cdn.jsdelivr.net/gh/MisterOval/MrOvalCore@master/Core.js"></script>` to your `<head>`
+#### add `<script src="https://cdn.jsdelivr.net/gh/MisterOval/MrOvalCore@master/Core.js"></script>` to your `<head>`
