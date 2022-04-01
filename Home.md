@@ -6,4 +6,4 @@
 
 ## How to install [MrOvalCore into your projects!](https://github.com/MisterOval/MrOvalCore/wiki/Adding-MrOvalCore-to-your-projects!)
 
-## All of the documentation is here
+## All of the documentation is [here](https://github.com/MisterOval/MrOvalCore/wiki/search-documentation)
