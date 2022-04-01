@@ -10,5 +10,5 @@
 ### this makes basically everything work. 
 
 ## To make sure that it loaded just do:
-### `if(createRectButton(width/2,height/2,190,70,30,"Test",null,null,null){console.log("Working!)}"`
+### `if(createRectButton(width/2,height/2,190,70,30,"Test"){console.log("Working!)}"`
 ### Then click it.
