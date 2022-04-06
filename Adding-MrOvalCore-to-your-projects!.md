@@ -19,4 +19,4 @@
 
 #### add `<script src="https://cdn.jsdelivr.net/gh/MisterOval/MrOvalCore@master/Core.js"></script>` to your `<head>`
 
-## Make sure to add `mOCSetup();` to your setup function, or some things may not work.
+## Make sure to add `mOCSetup();` to your setup function, and `mOCContinue();` in your draw function
