@@ -9,6 +9,8 @@
 ## In your setup function put `mOCSetup();`
 ### this makes basically everything work. 
 
+## less projects use this but for safety do `mOCContinue();` in your draw function
+
 ## To make sure that it loaded just do:
 ### `if(createRectButton(width/2,height/2,190,70,30,"Test"){console.log("Working!");}`
 ### Then click it.
