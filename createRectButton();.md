@@ -7,7 +7,7 @@
 
 ## Example:
 
-(createRectButton(width/2-width/4,height/2+height/4,190,70,30,"Start Sort",null,null,null)){<br/>
+if(createRectButton(width/2-width/4,height/2+height/4,190,70,30,"Start Sort",null,null,null)){<br/>
 textAlign(LEFT);<br/>
 startSort = true;<br/>
 }
