@@ -2,7 +2,7 @@
 
 ## Coming Next Update = ""
 
-## Value Types (use valuetype.includes(var))
+## Value Types
 
 ### "ints"
 
